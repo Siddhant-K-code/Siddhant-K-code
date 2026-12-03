@@ -126,6 +126,8 @@ I developed the concept and methodology, conducted and validated the study, and 
 ## Latest Blog Posts
 
 <!--START_SECTION:feed-->
+* [Amazon Ergo found the answer key on PyPI](https://siddhantkhare.com/writing/amazon-ergo-found-the-answer-key-on-pypi)
+* [Amazon's trillion-parameter model Ergo has a maths expert](https://siddhantkhare.com/writing/amazon-ergo-has-a-maths-expert)
 * [What to check before you merge an agent pull request](https://siddhantkhare.com/writing/what-to-check-before-you-merge-an-agent-pull-request)
 * [What agent pull requests carry for their reviewer](https://siddhantkhare.com/writing/what-agent-pull-requests-carry-for-reviewers)
 * [A skill that never loads is not a broken skill](https://siddhantkhare.com/writing/a-skill-that-never-loads-is-not-broken)
@@ -134,8 +136,6 @@ I developed the concept and methodology, conducted and validated the study, and 
 * [The cluster scaled to zero before its first request](https://siddhantkhare.com/writing/cluster-scaled-to-zero-before-first-request)
 * [I asked Codex to pick ten photos from my trip](https://siddhantkhare.com/writing/memory-journal-trip)
 * [Leave your coding agent for 5 minutes and most of its cache is gone](https://siddhantkhare.com/writing/coding-agent-cache-five-minutes)
-* [Your coding agent loses its cache while it waits for you](https://siddhantkhare.com/writing/agentic-inference-field-guide)
-* [A clever memory pattern in Copilot’s harness](https://siddhantkhare.com/writing/why-my-coding-agent-runs-insert-statements)
 <!--END_SECTION:feed-->
 
 ## Connect
