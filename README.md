@@ -126,6 +126,7 @@ I developed the concept and methodology, conducted and validated the study, and 
 ## Latest Blog Posts
 
 <!--START_SECTION:feed-->
+* [What your next coding agent can learn from the last run](https://siddhantkhare.com/writing/what-your-next-coding-agent-can-learn-from-the-last-run)
 * [Nine strange things Qwen4 did on one rented GPU](https://siddhantkhare.com/writing/nine-strange-things-qwen4-did)
 * [Amazon Ergo found the answer key on PyPI](https://siddhantkhare.com/writing/amazon-ergo-found-the-answer-key-on-pypi)
 * [Amazon's trillion-parameter model Ergo has a maths expert](https://siddhantkhare.com/writing/amazon-ergo-has-a-maths-expert)
@@ -135,7 +136,6 @@ I developed the concept and methodology, conducted and validated the study, and 
 * [Can a flaky test make a coding agent undo a good fix?](https://siddhantkhare.com/writing/the-test-lied-build-log-1)
 * [Your agent's clock is not the model's clock](https://siddhantkhare.com/writing/how-much-of-an-agent-run-is-model-work)
 * [The cluster scaled to zero before its first request](https://siddhantkhare.com/writing/cluster-scaled-to-zero-before-first-request)
-* [I asked Codex to pick ten photos from my trip](https://siddhantkhare.com/writing/memory-journal-trip)
 <!--END_SECTION:feed-->
 
 ## Connect
