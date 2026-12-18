@@ -126,6 +126,7 @@ I developed the concept and methodology, conducted and validated the study, and 
 ## Latest Blog Posts
 
 <!--START_SECTION:feed-->
+* [Anthropic's quality target misses 98% of bad agent merges](https://siddhantkhare.com/writing/anthropic-quality-target-misses-bad-agent-merges)
 * [What happens after an agent pull request merges](https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges)
 * [What your next coding agent can learn from the last run](https://siddhantkhare.com/writing/what-your-next-coding-agent-can-learn-from-the-last-run)
 * [Nine strange things Qwen4 did on one rented GPU](https://siddhantkhare.com/writing/nine-strange-things-qwen4-did)
@@ -135,7 +136,6 @@ I developed the concept and methodology, conducted and validated the study, and 
 * [What agent pull requests carry for their reviewer](https://siddhantkhare.com/writing/what-agent-pull-requests-carry-for-reviewers)
 * [A skill that never loads is not a broken skill](https://siddhantkhare.com/writing/a-skill-that-never-loads-is-not-broken)
 * [Can a flaky test make a coding agent undo a good fix?](https://siddhantkhare.com/writing/the-test-lied-build-log-1)
-* [Your agent's clock is not the model's clock](https://siddhantkhare.com/writing/how-much-of-an-agent-run-is-model-work)
 <!--END_SECTION:feed-->
 
 ## Connect
