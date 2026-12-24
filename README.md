@@ -126,6 +126,7 @@ I developed the concept and methodology, conducted and validated the study, and 
 ## Latest Blog Posts
 
 <!--START_SECTION:feed-->
+* [What if your codebase learned like a chess engine?](https://siddhantkhare.com/writing/chess-engine-for-my-codebase)
 * [Learnings from self-hosting Muse Glimmer: it kept pace with Sonnet](https://siddhantkhare.com/writing/self-hosting-muse-glimmer)
 * [Anthropic's quality target misses 98% of bad agent merges](https://siddhantkhare.com/writing/anthropic-quality-target-misses-bad-agent-merges)
 * [What happens after an agent pull request merges](https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges)
@@ -135,7 +136,6 @@ I developed the concept and methodology, conducted and validated the study, and 
 * [Amazon's trillion-parameter model Ergo has a maths expert](https://siddhantkhare.com/writing/amazon-ergo-has-a-maths-expert)
 * [What to check before you merge an agent pull request](https://siddhantkhare.com/writing/what-to-check-before-you-merge-an-agent-pull-request)
 * [What agent pull requests carry for their reviewer](https://siddhantkhare.com/writing/what-agent-pull-requests-carry-for-reviewers)
-* [A skill that never loads is not a broken skill](https://siddhantkhare.com/writing/a-skill-that-never-loads-is-not-broken)
 <!--END_SECTION:feed-->
 
 ## Connect
